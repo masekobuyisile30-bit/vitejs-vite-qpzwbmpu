@@ -241,7 +241,7 @@ export default function App() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center px-4">
                 <button onClick={() => navigateTo('services')} className="w-full sm:w-auto bg-blue-800 text-white px-8 py-4 rounded-xl text-base font-medium shadow-lg hover:-translate-y-1 transition-transform">Explore Services</button>
-                <a href="https://wa.me/27662135026" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-white border border-slate-200 text-slate-700 px-8 py-4 rounded-xl text-base font-medium hover:-translate-y-1 transition-transform">WhatsApp Us</a>
+                <a href="https://wa.me/27715530427" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-white border border-slate-200 text-slate-700 px-8 py-4 rounded-xl text-base font-medium hover:-translate-y-1 transition-transform">WhatsApp Us</a>
               </div>
             </div>
           </section>
