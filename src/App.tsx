@@ -324,7 +324,7 @@ export default function App() {
                   )}
                 </div>
                 <div className="flex flex-col justify-center gap-4">
-                  <a href="tel:071 553 0427" className="flex items-center gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:-translate-y-1 hover:border-blue-200 transition-all duration-300"><Phone size={20} className="text-blue-800" /><div><p className="text-base font-medium">Call Us</p><p className="text-sm text-slate-500">066 213 5026</p></div></a>
+                  <a href="tel:071 553 0427" className="flex items-center gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:-translate-y-1 hover:border-blue-200 transition-all duration-300"><Phone size={20} className="text-blue-800" /><div><p className="text-base font-medium">Call Us</p><p className="text-sm text-slate-500">071 553 0427</p></div></a>
                   <a href="mailto:info@dovlix.com" className="flex items-center gap-4 bg-white border border-slate-200 rounded-2xl p-5 hover:-translate-y-1 hover:border-blue-200 transition-all duration-300"><Mail size={20} className="text-blue-800" /><div><p className="text-base font-medium">Email Us</p><p className="text-sm text-slate-500">info@dovlix.com</p></div></a>
                 </div>
               </div>
